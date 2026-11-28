@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/t-skgm/du-watcher/used-analog-jrock</id>
     <title>DU Watcher: 中古アナログ/日本のロック</title>
-    <updated>2026-11-27T13:26:08.338Z</updated>
+    <updated>2026-11-28T12:40:01.399Z</updated>
     <generator>du-watcher</generator>
     <author>
         <name>t-skgm</name>
@@ -12,26 +12,95 @@
     <subtitle>DU Watcher feed: 中古アナログ/日本のロック</subtitle>
     <rights>t-skgm</rights>
     <entry>
-        <title type="html"><![CDATA[Takuro Okada / 岡田拓郎 - Still Water（7インチ）]]></title>
-        <id>https://diskunion.net/used/detail/1009297069</id>
-        <link href="https://diskunion.net/used/detail/1009297069"/>
-        <updated>2026-11-27T13:26:06.734Z</updated>
+        <title type="html"><![CDATA[さらさ - GOLDEN CHILD(COLOR VINYL)]]></title>
+        <id>https://diskunion.net/used/detail/1009293051</id>
+        <link href="https://diskunion.net/used/detail/1009293051"/>
+        <updated>2026-11-28T12:40:00.038Z</updated>
         <content type="html"><![CDATA[
-        <b>Takuro Okada / 岡田拓郎 - Still Water（7インチ）</b><br>
+        <b>さらさ - GOLDEN CHILD(COLOR VINYL)</b><br>
         <br>
-        価格: 2650円<br>
-        盤質: B<br>
+        価格: 4850円<br>
+        盤質: A<br>
         <br>
         <br>
-        ジャンル: 日本のロック・J-POP・インディーズ<br>
-        レーベル: TOKA<br>
-        フォーマット: 7"(レコード)<br>
+        ジャンル: ソウル・ブルース<br>
+        レーベル: ASTERI ENTERTAINMENT<br>
+        フォーマット: LP(レコード)<br>
         <br>
-        登録日: 2026-11-27T13:26:06.734Z<br>
-        更新日: 2026-11-27T13:26:06.734Z<br>
-        クロール日: 2026-11-27T13:26:06.591Z<br>
+        登録日: 2026-11-28T12:40:00.038Z<br>
+        更新日: 2026-11-28T12:40:00.038Z<br>
+        クロール日: 2026-11-28T12:39:59.881Z<br>
         <br>
-        <a href="https://diskunion.net/used/detail/1009297069">商品ページ</a>
+        <a href="https://diskunion.net/used/detail/1009293051">商品ページ</a>
+        ]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[さらさ - ネイルの島(COLOR VINYL)]]></title>
+        <id>https://diskunion.net/used/detail/1009293066</id>
+        <link href="https://diskunion.net/used/detail/1009293066"/>
+        <updated>2026-11-28T12:40:00.045Z</updated>
+        <content type="html"><![CDATA[
+        <b>さらさ - ネイルの島(COLOR VINYL)</b><br>
+        <br>
+        価格: 3650円<br>
+        盤質: A<br>
+        <br>
+        <br>
+        ジャンル: ソウル・ブルース<br>
+        レーベル: ASTERI ENTERTAINMENT<br>
+        フォーマット: LP(レコード)<br>
+        <br>
+        登録日: 2026-11-28T12:40:00.045Z<br>
+        更新日: 2026-11-28T12:40:00.045Z<br>
+        クロール日: 2026-11-28T12:39:59.881Z<br>
+        <br>
+        <a href="https://diskunion.net/used/detail/1009293066">商品ページ</a>
+        ]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[さらさ - Live Bluesy(COLOR VINYL)]]></title>
+        <id>https://diskunion.net/used/detail/1009281266</id>
+        <link href="https://diskunion.net/used/detail/1009281266"/>
+        <updated>2026-11-28T12:40:00.051Z</updated>
+        <content type="html"><![CDATA[
+        <b>さらさ - Live Bluesy(COLOR VINYL)</b><br>
+        <br>
+        価格: 3650円<br>
+        盤質: A<br>
+        <br>
+        <br>
+        ジャンル: ソウル・ブルース<br>
+        レーベル: ソニー・ミュージック・エンターテイメント<br>
+        フォーマット: LP(レコード)<br>
+        <br>
+        登録日: 2026-11-28T12:40:00.051Z<br>
+        更新日: 2026-11-28T12:40:00.051Z<br>
+        クロール日: 2026-11-28T12:39:59.882Z<br>
+        <br>
+        <a href="https://diskunion.net/used/detail/1009281266">商品ページ</a>
+        ]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JUNK FUJIYAMA / ジャンク フジヤマ - BREEZE LAST FOREVER（LP）]]></title>
+        <id>https://diskunion.net/used/detail/1009268653</id>
+        <link href="https://diskunion.net/used/detail/1009268653"/>
+        <updated>2026-11-28T12:40:00.322Z</updated>
+        <content type="html"><![CDATA[
+        <b>JUNK FUJIYAMA / ジャンク フジヤマ - BREEZE LAST FOREVER（LP）</b><br>
+        <br>
+        価格: 4100円<br>
+        盤質: B+<br>
+        <br>
+        <br>
+        ジャンル: 平成J-POP<br>
+        レーベル: FOURTH WAVE RECORD FACTORY<br>
+        フォーマット: LP(レコード)<br>
+        <br>
+        登録日: 2026-11-28T12:40:00.322Z<br>
+        更新日: 2026-11-28T12:40:00.322Z<br>
+        クロール日: 2026-11-28T12:39:59.898Z<br>
+        <br>
+        <a href="https://diskunion.net/used/detail/1009268653">商品ページ</a>
         ]]></content>
     </entry>
 </feed>
