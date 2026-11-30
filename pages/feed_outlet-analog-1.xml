@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/t-skgm/du-watcher/outlet-analog-1</id>
     <title>DU Watcher: アウトレットアナログ</title>
-    <updated>2026-11-29T12:54:32.436Z</updated>
+    <updated>2026-11-30T14:50:45.559Z</updated>
     <generator>du-watcher</generator>
     <author>
         <name>t-skgm</name>
@@ -11,4 +11,50 @@
     <link rel="self" href="https://t-skgm.github.io/du-watcher/feed_outlet-analog-1.xml"/>
     <subtitle>DU Watcher feed: アウトレットアナログ</subtitle>
     <rights>t-skgm</rights>
+    <entry>
+        <title type="html"><![CDATA[SWINGIN' UTTERS - STREETS OF SAN FRANCISCO]]></title>
+        <id>https://diskunion.net/detail/1007466073</id>
+        <link href="https://diskunion.net/detail/1007466073"/>
+        <updated>2026-11-30T14:50:37.464Z</updated>
+        <content type="html"><![CDATA[
+        <b>SWINGIN' UTTERS - STREETS OF SAN FRANCISCO</b><br>
+        <br>
+        価格: 3157円<br>
+        盤質: アウトレット<br>
+        割引率: 30%<br>
+        <br>
+        ジャンル: パンク<br>
+        レーベル: FAT WRECK CHORDS<br>
+        フォーマット: LP(レコード)<br>
+        <br>
+        登録日: 2026-11-30T14:50:37.464Z<br>
+        更新日: 2026-11-30T14:50:37.464Z<br>
+        クロール日: 2026-11-30T14:50:37.385Z<br>
+        <br>
+        <a href="https://diskunion.net/detail/1007466073">商品ページ</a>
+        ]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TERRANULLIUS - BEACHABILLY BAD BOYS (LP)]]></title>
+        <id>https://diskunion.net/detail/1008667516</id>
+        <link href="https://diskunion.net/detail/1008667516"/>
+        <updated>2026-11-30T14:50:37.471Z</updated>
+        <content type="html"><![CDATA[
+        <b>TERRANULLIUS - BEACHABILLY BAD BOYS (LP)</b><br>
+        <br>
+        価格: 3927円<br>
+        盤質: アウトレット<br>
+        割引率: 30%<br>
+        <br>
+        ジャンル: パンク<br>
+        レーベル: BAD BILLY<br>
+        フォーマット: LP(レコード)<br>
+        <br>
+        登録日: 2026-11-30T14:50:37.471Z<br>
+        更新日: 2026-11-30T14:50:37.471Z<br>
+        クロール日: 2026-11-30T14:50:37.385Z<br>
+        <br>
+        <a href="https://diskunion.net/detail/1008667516">商品ページ</a>
+        ]]></content>
+    </entry>
 </feed>
