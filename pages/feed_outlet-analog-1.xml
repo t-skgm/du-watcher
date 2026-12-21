@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/t-skgm/du-watcher/outlet-analog-1</id>
     <title>DU Watcher: アウトレットアナログ</title>
-    <updated>2026-12-20T09:53:25.659Z</updated>
+    <updated>2026-12-21T11:29:14.921Z</updated>
     <generator>du-watcher</generator>
     <author>
         <name>t-skgm</name>
@@ -11,73 +11,4 @@
     <link rel="self" href="https://t-skgm.github.io/du-watcher/feed_outlet-analog-1.xml"/>
     <subtitle>DU Watcher feed: アウトレットアナログ</subtitle>
     <rights>t-skgm</rights>
-    <entry>
-        <title type="html"><![CDATA[AIR / エール - AIR MOON SAFARI (THE ATHENS CONCERT) (LP) (LIMITED TO 13000, INDIE-EXCLUSIVE)]]></title>
-        <id>https://diskunion.net/detail/1009185333</id>
-        <link href="https://diskunion.net/detail/1009185333"/>
-        <updated>2026-12-20T09:53:12.495Z</updated>
-        <content type="html"><![CDATA[
-        <b>AIR / エール - AIR MOON SAFARI (THE ATHENS CONCERT) (LP) (LIMITED TO 13000, INDIE-EXCLUSIVE)</b><br>
-        <br>
-        価格: 2640円<br>
-        盤質: アウトレット<br>
-        割引率: 40%<br>
-        <br>
-        ジャンル: ロック・ポップス・インディーロック<br>
-        レーベル: RHINO<br>
-        フォーマット: LP(レコード)<br>
-        <br>
-        登録日: 2026-12-20T09:53:12.495Z<br>
-        更新日: 2026-12-20T09:53:12.495Z<br>
-        クロール日: 2026-12-20T09:53:12.429Z<br>
-        <br>
-        <a href="https://diskunion.net/detail/1009185333">商品ページ</a>
-        ]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ADORABLE / アドラブル - SUNSHINE BOY (12")]]></title>
-        <id>https://diskunion.net/detail/1009195394</id>
-        <link href="https://diskunion.net/detail/1009195394"/>
-        <updated>2026-12-20T09:53:12.502Z</updated>
-        <content type="html"><![CDATA[
-        <b>ADORABLE / アドラブル - SUNSHINE BOY (12")</b><br>
-        <br>
-        価格: 3250円<br>
-        盤質: S<br>
-        割引率: 40%<br>
-        <br>
-        ジャンル: ロック・ポップス・インディーロック<br>
-        レーベル: BROADCAST<br>
-        フォーマット: 12"(レコード)<br>
-        <br>
-        登録日: 2026-12-20T09:53:12.502Z<br>
-        更新日: 2026-12-20T09:53:12.502Z<br>
-        クロール日: 2026-12-20T09:53:12.430Z<br>
-        <br>
-        <a href="https://diskunion.net/detail/1009195394">商品ページ</a>
-        ]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OASIS / オアシス - OH CANADUH! RECORDED LIVE AT THE COMMODORE BALLROOM, VANCOUVER FEBRUARY 25TH, 1995 - FM BROADCAST (YELLOW VINYL LP)]]></title>
-        <id>https://diskunion.net/detail/1009300383</id>
-        <link href="https://diskunion.net/detail/1009300383"/>
-        <updated>2026-12-20T09:53:12.509Z</updated>
-        <content type="html"><![CDATA[
-        <b>OASIS / オアシス - OH CANADUH! RECORDED LIVE AT THE COMMODORE BALLROOM, VANCOUVER FEBRUARY 25TH, 1995 - FM BROADCAST (YELLOW VINYL LP)</b><br>
-        <br>
-        価格: 4059円<br>
-        盤質: アウトレット<br>
-        割引率: 10%<br>
-        <br>
-        ジャンル: ロック・ポップス・インディーロック<br>
-        レーベル: COUGH COOL<br>
-        フォーマット: LP(レコード)<br>
-        <br>
-        登録日: 2026-12-20T09:53:12.509Z<br>
-        更新日: 2026-12-20T09:53:12.509Z<br>
-        クロール日: 2026-12-20T09:53:12.430Z<br>
-        <br>
-        <a href="https://diskunion.net/detail/1009300383">商品ページ</a>
-        ]]></content>
-    </entry>
 </feed>
