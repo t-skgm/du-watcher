@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://github.com/t-skgm/du-watcher/used-analog-jrock</id>
     <title>DU Watcher: 中古アナログ/日本のロック</title>
-    <updated>2026-12-29T11:58:09.202Z</updated>
+    <updated>2026-12-30T11:30:36.211Z</updated>
     <generator>du-watcher</generator>
     <author>
         <name>t-skgm</name>
@@ -12,49 +12,49 @@
     <subtitle>DU Watcher feed: 中古アナログ/日本のロック</subtitle>
     <rights>t-skgm</rights>
     <entry>
-        <title type="html"><![CDATA[HIROMASA SUZUKI / 鈴木宏昌 - HIGH FLYING / ハイ・フライング(LP/Clear Orange Vinyl)]]></title>
-        <id>https://diskunion.net/used/detail/1009245002</id>
-        <link href="https://diskunion.net/used/detail/1009245002"/>
-        <updated>2026-12-29T11:58:07.854Z</updated>
+        <title type="html"><![CDATA[EGO-WRAPPIN' - Phantom of Love(ピクチャーレコード)]]></title>
+        <id>https://diskunion.net/used/detail/1009300411</id>
+        <link href="https://diskunion.net/used/detail/1009300411"/>
+        <updated>2026-12-30T11:30:34.843Z</updated>
         <content type="html"><![CDATA[
-        <b>HIROMASA SUZUKI / 鈴木宏昌 - HIGH FLYING / ハイ・フライング(LP/Clear Orange Vinyl)</b><br>
+        <b>EGO-WRAPPIN' - Phantom of Love(ピクチャーレコード)</b><br>
         <br>
-        価格: 4250円<br>
-        盤質: B+<br>
+        価格: 6750円<br>
+        盤質: B<br>
         <br>
         <br>
-        ジャンル: ジャズ<br>
-        レーベル: 日本コロムビア<br>
+        ジャンル: 平成J-POP<br>
+        レーベル: トイズファクトリー<br>
         フォーマット: LP(レコード)<br>
         <br>
-        登録日: 2026-12-29T11:58:07.854Z<br>
-        更新日: 2026-12-29T11:58:07.854Z<br>
-        クロール日: 2026-12-29T11:58:07.623Z<br>
+        登録日: 2026-12-30T11:30:34.843Z<br>
+        更新日: 2026-12-30T11:30:34.843Z<br>
+        クロール日: 2026-12-30T11:30:34.698Z<br>
         <br>
-        <a href="https://diskunion.net/used/detail/1009245002">商品ページ</a>
+        <a href="https://diskunion.net/used/detail/1009300411">商品ページ</a>
         ]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rie Murakami / 村上リエ - SAHARA（LP）]]></title>
-        <id>https://diskunion.net/used/detail/1009264039</id>
-        <link href="https://diskunion.net/used/detail/1009264039"/>
-        <updated>2026-12-29T11:58:07.908Z</updated>
+        <title type="html"><![CDATA[MASAMICHI SUGI / 杉真理 - MUSIC MAN（LP）]]></title>
+        <id>https://diskunion.net/used/detail/1009228884</id>
+        <link href="https://diskunion.net/used/detail/1009228884"/>
+        <updated>2026-12-30T11:30:35.722Z</updated>
         <content type="html"><![CDATA[
-        <b>Rie Murakami / 村上リエ - SAHARA（LP）</b><br>
+        <b>MASAMICHI SUGI / 杉真理 - MUSIC MAN（LP）</b><br>
         <br>
-        価格: 4650円<br>
-        盤質: A<br>
+        価格: 3650円<br>
+        盤質: B+<br>
         <br>
         <br>
         ジャンル: 日本のロック・J-POP・インディーズ<br>
-        レーベル: ドレッド・ライオン<br>
+        レーベル: FOURTH WAVE RECORD FACTORY<br>
         フォーマット: LP(レコード)<br>
         <br>
-        登録日: 2026-12-29T11:58:07.908Z<br>
-        更新日: 2026-12-29T11:58:07.908Z<br>
-        クロール日: 2026-12-29T11:58:07.626Z<br>
+        登録日: 2026-12-30T11:30:35.722Z<br>
+        更新日: 2026-12-30T11:30:35.722Z<br>
+        クロール日: 2026-12-30T11:30:34.776Z<br>
         <br>
-        <a href="https://diskunion.net/used/detail/1009264039">商品ページ</a>
+        <a href="https://diskunion.net/used/detail/1009228884">商品ページ</a>
         ]]></content>
     </entry>
 </feed>
